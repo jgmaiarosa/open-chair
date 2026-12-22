@@ -30,6 +30,4 @@
 - Entregar visual sem avisar que ele não foi visto.
 
 ## Próximo passo
-- João testa o site com a IA ligada e aprova o visual.
-- João explica o caminho de um cancelamento: `app.js` -> `server/app.js` -> `clinic.js`.
-- Opcional: auditoria e hospedagem do site.
+- Projeto concluído (versão 1.0.0). Opcionais: hospedagem (guia em docs/hospedagem.md) e auditoria, que não foi feita.

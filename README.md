@@ -4,6 +4,8 @@ A front desk demo for dental clinics: sort patient messages, open cancelled time
 
 This is a study project, built with help from Claude (AI). It isn't ready for real patient data.
 
+**Status:** complete (version 1.0.0, December 2026).
+
 ![The day's schedule drawn as rows of teeth, with a dark gap at 10:00 where a visit was cancelled](docs/images/schedule.jpg)
 
 ## Run it
@@ -62,6 +64,10 @@ If Gemini fails or the limit is reached, the keyword rules take over. Messages t
 On the free tier, Google may use the messages to improve its products and people may read them, so use made-up messages only. Google requires the paid tier for apps offered to people in the EEA, the UK or Switzerland, and doesn't allow Gemini API use in clinical practice. See the [terms](https://aistudio.google.com/docs/terms).
 
 On December 22, 2026, Gemini 3.5 Flash-Lite sorted all 24 test messages correctly, including the 6 urgent ones. That is a small, made-up sample, so a person still approves every reply. The free tier has a per-minute limit; an earlier, faster run left 10 messages unanswered.
+
+## Put it online
+
+Follow the [hosting guide](docs/hospedagem.md) (in Portuguese). It uses a free Render web service.
 
 ## Known limits
 
