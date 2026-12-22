@@ -4,6 +4,8 @@ A front desk demo for dental clinics: sort patient messages, open cancelled time
 
 This is a study project, built with help from Claude (AI). It isn't ready for real patient data.
 
+![The day's schedule drawn as rows of teeth, with a dark gap at 10:00 where a visit was cancelled](docs/images/schedule.jpg)
+
 ## Run it
 
 You need Node.js 24 or newer.
@@ -23,6 +25,8 @@ On Windows PowerShell, use `npm.cmd` if `npm` is blocked.
 - **Waitlist offers:** offer an open time to everyone who can come at that time of day. The first yes gets it, everyone else is told it is gone, and a booked patient drops out of all other offers. The visitor answers for the patients; no real text is sent.
 - **Careful sorting:** when no rule matches, the message is marked "Not sure" and a person chooses the topic. Messages flagged as urgent never get a suggested reply.
 - **Private demos:** each visitor gets a separate copy of the clinic, which expires after two hours.
+
+![Three waitlist patients were offered 10:00: Sam said no, Alex and Noor can still answer yes or no](docs/images/offer.jpg)
 
 ## How it's built
 
