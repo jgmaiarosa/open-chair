@@ -1,0 +1,15 @@
+{
+  "name": "open-chair",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --test tests/*.test.js",
+    "eval:rules": "node scripts/eval.js --rules",
+    "eval:ai": "node --env-file-if-exists=.env scripts/eval.js --ai"
+  }
+}

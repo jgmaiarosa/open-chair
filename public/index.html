@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Chair: fill cancelled dental visits</title>
+  <meta name="description" content="A front desk demo for dental clinics. Sort patient messages, open cancelled times and fill them from the waitlist.">
+  <meta name="theme-color" content="#f7a399">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="hero">
+    <header class="top">
+      <a class="brand" href="#main"><img src="favicon.svg" alt="" width="30" height="30">Open Chair</a>
+      <nav aria-label="Main">
+        <a href="#inbox">Inbox</a>
+        <a href="#how">How it works</a>
+        <a href="#limits">Limits</a>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1" aria-labelledby="headline">
+      <div class="opening">
+        <h1 id="headline">There's a gap at 10:00.</h1>
+        <div class="opening-text">
+          <p id="next-text">You're running the front desk of a small dental clinic.</p>
+          <button type="button" class="next" id="next" hidden></button>
+        </div>
+      </div>
+      <div class="board" id="board" role="group" aria-label="Today's schedule"><p class="loading">Loading the schedule</p></div>
+      <div class="fit" id="fit" tabindex="-1" hidden></div>
+      <div class="board-foot">
+        <p>Everyone here is made up, and no patient is ever contacted.</p>
+        <button type="button" class="quiet" id="reset">Start over</button>
+      </div>
+      <noscript><p class="small">The schedule needs JavaScript to run.</p></noscript>
+    </main>
+  </div>
+
+  <section class="inbox" id="inbox" aria-labelledby="inbox-title">
+    <div class="wide">
+      <div class="section-head">
+        <h2 id="inbox-title">This morning's messages</h2>
+        <p>Pick a message, check the reply, approve it.</p>
+      </div>
+      <div class="desk">
+        <div>
+          <ul id="messages"></ul>
+          <details id="own-box">
+          <summary>Try your own message</summary>
+          <form id="own" novalidate>
+            <label for="own-text">Write as a patient</label>
+            <textarea id="own-text" rows="3" maxlength="500" aria-describedby="own-hint own-error" placeholder="I can't make it on Friday"></textarea>
+            <p class="hint" id="own-hint">Use made-up details only. This demo's data expires after two hours.</p>
+            <p class="hint" id="ai-notice" hidden>Your message goes to Google's Gemini. Google may use it to improve its products, and people may read it.</p>
+            <p class="error" id="own-error" role="alert"></p>
+            <button type="submit">Send to the inbox</button>
+          </form>
+          </details>
+        </div>
+        <div class="reader" id="reader" tabindex="-1" role="region" aria-label="Selected message"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wide">
+      <h2 id="how-title">From message to filled chair</h2>
+      <ol>
+        <li>
+          <div class="arch" aria-hidden="true"><i></i><i></i><i class="asked"></i><i></i><i></i></div>
+          <h3>Someone cancels</h3><p>Their message is sorted, and a reply is ready for you to check.</p>
+        </li>
+        <li>
+          <div class="arch" aria-hidden="true"><i></i><i></i><i class="hole"></i><i></i><i></i></div>
+          <h3>You approve</h3><p>The time opens on the schedule. Nothing changes until you say so.</p>
+        </li>
+        <li>
+          <div class="arch" aria-hidden="true"><i></i><i></i><i class="new"></i><i></i><i></i></div>
+          <h3>Someone else takes it</h3><p>Everyone on the waitlist who can come gets the offer. The first yes takes the chair.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="limits" id="limits" aria-labelledby="limits-title">
+    <div class="wide limits-grid">
+      <h2 id="limits-title">What it can't do</h2>
+      <div>
+        <p>This is a study project, not a product for a real clinic.</p>
+        <p>I tested the keyword rules on 24 new messages. They sorted 5, left 19 for a person and got none wrong. Five of those 19 were urgent, so a person still has to read every message.</p>
+        <p>It isn't connected to phones, calendars or patient records. Real patient data would need legal review, contracts and stronger controls.</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="toast" id="toast" role="status"></p>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
