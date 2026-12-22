@@ -5,7 +5,7 @@
 - Objetivo mudou: é uma demonstração para o GitHub, não um serviço à venda. Contato e e-mail saíram.
 - Testes automáticos passam; fluxos e medidas conferidos no navegador, de 375 a 1440 px.
 - IA real (Gemini) testada em 22/12/2026: 24 de 24 mensagens certas, 6 de 6 urgências. Amostra pequena. O limite grátis é por minuto. Visual conferido com screenshots, liberados pelo João para este ajuste.
-- Primeiro commit feito, com o e-mail privado (noreply) do GitHub. Ainda não publicado.
+- No GitHub como repositório privado (jgmaiarosa/open-chair), com o e-mail privado do GitHub nos commits.
 
 ## Decisões
 - Visual: a agenda é uma arcada, cada consulta é um dente e o cancelamento é o dente que falta.
@@ -32,4 +32,4 @@
 ## Próximo passo
 - João testa o site com a IA ligada e aprova o visual.
 - João explica o caminho de um cancelamento: `app.js` -> `server/app.js` -> `clinic.js`.
-- Auditoria (opcional) e publicação no GitHub, com autorização.
+- Conferir a página no GitHub, auditoria (opcional) e só então abrir para o público, com autorização.
